@@ -1,0 +1,23 @@
+{
+  "name": "Ogden 词汇 - 雅思基础词库",
+  "short_name": "Ogden词汇",
+  "description": "基于奥格登基础英语词表的雅思词汇记忆应用",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F5F7",
+  "theme_color": "#007AFF",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
